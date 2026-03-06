@@ -131,10 +131,10 @@ export default function HowItWorks() {
         }}>
           <div>
             <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "1.2rem", color: "white" }}>
-              Lux<span style={{ color: "#C9A84C" }}>Report</span>
+              M&amp;M <span style={{ color: "#C9A84C" }}>Advisory</span>
             </div>
             <div style={{ marginTop: "0.4rem", fontSize: "0.78rem", color: "#8A94A0" }}>
-              Financial Services S.à r.l. — Luxembourg
+              S.à r.l. — Luxembourg
             </div>
           </div>
           <div style={{ fontSize: "0.75rem", color: "#8A94A0", lineHeight: 1.6, maxWidth: 420 }}>
@@ -142,9 +142,9 @@ export default function HowItWorks() {
             demonstration are entirely fictional and used for illustrative purposes only.
           </div>
           <div style={{ fontSize: "0.8rem", color: "rgba(255,255,255,0.6)", textAlign: "right", display: "flex", flexDirection: "column", gap: "0.3rem" }}>
-            <span>contact@luxreport.lu</span>
-            <a href="#" style={{ color: "#C9A84C", textDecoration: "none" }}>www.luxreport.lu</a>
-            <span style={{ color: "#8A94A0", fontSize: "0.7rem", marginTop: "0.2rem" }}>© 2025 LuxReport</span>
+            <span>contact@mm-advisory.lu</span>
+            <a href="#" style={{ color: "#C9A84C", textDecoration: "none" }}>www.mm-advisory.lu</a>
+            <span style={{ color: "#8A94A0", fontSize: "0.7rem", marginTop: "0.2rem" }}>© 2025 M&amp;M Advisory</span>
           </div>
         </div>
       </footer>

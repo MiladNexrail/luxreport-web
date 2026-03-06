@@ -210,7 +210,7 @@ export default function Contact() {
           )}
           {status === "error" && (
             <p style={{ marginTop: "1rem", color: "#B03030", fontSize: "0.88rem" }}>
-              Something went wrong. Please email us at contact@luxreport.lu instead.
+              Something went wrong. Please email us at contact@mm-advisory.lu instead.
             </p>
           )}
         </form>

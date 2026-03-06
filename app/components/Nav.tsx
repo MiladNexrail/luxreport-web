@@ -37,7 +37,7 @@ export default function Nav() {
     >
       {/* Logo */}
       <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "1.35rem", color: "white" }}>
-        Lux<span style={{ color: "#C9A84C" }}>Report</span>
+        M&amp;M <span style={{ color: "#C9A84C" }}>Advisory</span>
       </div>
 
       {/* Desktop Links */}

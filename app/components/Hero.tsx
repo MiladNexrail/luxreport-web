@@ -63,7 +63,7 @@ export default function Hero() {
         color: "rgba(255,255,255,0.6)", fontWeight: 300,
         animation: "fadeUp 0.8s ease 0.6s both",
       }}>
-        LuxReport transforms raw PCN trial balance data into statutory Luxembourg
+        M&amp;M Advisory transforms raw PCN trial balance data into statutory Luxembourg
         GAAP accounts and management dashboards — in seconds, not days.
       </p>
 

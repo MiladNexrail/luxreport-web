@@ -22,8 +22,8 @@ export async function POST(request: Request) {
           Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
         },
         body: JSON.stringify({
-          from: "LuxReport <onboarding@resend.dev>",
-          to: "contact@luxreport.lu",
+          from: "M&M Advisory <onboarding@resend.dev>",
+          to: "contact@mm-advisory.lu",
           subject: `Custom report request from ${name}${company ? ` (${company})` : ""}`,
           text: emailBody,
         }),
